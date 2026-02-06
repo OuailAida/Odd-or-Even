@@ -1,0 +1,61 @@
+
+
+
+#container {
+  text-align: center;
+  font-family: Arial;
+  height: 300px;
+}
+
+#label {
+  font-size: 3.5rem;
+  margin-bottom:50px;
+}
+
+#oddEven {
+  padding: 10px 30px;
+  font-size: 20px ;
+  text-align: center;
+}
+
+#numBtn {
+  margin-top: 20px;
+  padding: 6px 20px;
+  font-size: large;
+  font-weight: bold;
+  background-color: rgba(71, 117, 246, 0.781);
+  color: white;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+#result {
+ font-size: 2rem;
+}
+
+
+#numBtn:hover {
+  background-color: rgba(113, 148, 242, 0.781);
+}
+
+#numBtn:active {
+  background-color: rgba(146, 172, 243, 0.781);
+}
+
+#Ns {
+  margin-top: 550px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 2rem;
+}
+
+#hint {
+  text-align: left;
+  display: inline;
+  font-size: 1.1em;
+}
+
+.pop {
+  color: red;
+  font-weight: bold;
+}
